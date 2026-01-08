@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Выберите тип опроса</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #23272e; /* Тёмный фон, как на примере */
+        }
+        .container {
+            background-color: white;
+            border-radius: 10px;
+            padding: 30px;
+            width: 80%;
+            max-width: 600px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #007acc;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        p {
+            color: #666;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+        .button {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            margin: 10px 0;
+            background-color: #007acc;
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        .button:hover {
+            background-color: #005aa5;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Выберите тип опроса</h1>
+        <p>Нажмите необходимую форму запроса — откроется соответствующая Яндекс Форма.</p>
+        <a href="URL_ПЕРВОЙ_ФОРМЫ" class="button">Нам важно услышать каждого</a>
+        <a href="URL_ВТОРОЙ_ФОРМЫ" class="button">Нам важна каждая идея!</a>
+        <p style="margin-top: 20px; color: #666; font-size: 12px;">Если формы не открываются — проверьте доступ к forms.yandex.ru из вашей сети.</p>
+    </div>
+</body>
+</html>
